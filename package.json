@@ -29,17 +29,17 @@
     "lint": "jshint index.js lib"
   },
   "dependencies": {
-    "bluebird": "^2.9.13",
-    "body-parser": "^1.10.0",
-    "bookshelf": "^0.8.1",
-    "cli-table": "^0.3.1",
-    "cors": "^2.5.2",
+    "bluebird": "^3.7.2",
+    "body-parser": "^1.19.0",
+    "bookshelf": "^0.15.2",
+    "cli-table": "^0.3.11",
+    "cors": "^2.8.5",
     "endpoints": "^0.9.0",
-    "express": "^4.10.6",
+    "express": "^4.17.1",
     "express-routebuilder": "^2.1.0",
     "fantasy-database": "endpoints/fantasy-database#master",
-    "knex": "^0.8.6",
-    "sqlite3": "^3.0.4"
+    "knex": "^0.16.0",
+    "sqlite3": "^5.1.6"
   },
   "devDependencies": {
     "jshint": "^2.5.11"
